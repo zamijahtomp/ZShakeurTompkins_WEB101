@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- head
+
+        Purpose:
+        - Title used here shows up in the browser tab
+        - Link to the favicon (small image that appears in the browser tab)
+        - Link to the CSS file (used to style the webpage)
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) (favicon)
+        - [ ] Any time after
+        -->
+        <title>Learn about Juneteenth!</title>
+        <link rel="icon" href="./img/dgiov54-90966094-8ff8-4904-87fa-4fcc200a694e.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    
+    <body>
+    
+        <!-- navbar
+
+        Purpose:
+        - Navigation bar that allows users to jump to different sections of the webpage
+        - Also holds buttons for user settings (dark mode, reduce motion)
+
+        When To Modify:
+        - [ ] Project 4 (REQUIRED FEATURE)
+        - [ ] Project 5 (REQUIRED FEATURE) 
+        - [ ] Project 8 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        -->
+        <header class="main-header-block">
+        <div class="navbar">
+            <ul>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#about">About</a></li>
+            <li><button id="theme-button">Dark Mode</button></li>
+            <li><button id="motion-button">Reduce Motion</button></li>
+            </ul>
+        </div>
+
+        <!-- headings
+
+        Purpose:
+        - Main header section of the webpage
+        - Contains the title, subtitle, image, and key buttons for the webpage
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 3 (REQUIRED FEATURE) 
+        - [ ] Project 4 (REQUIRED FEATURE) 
+        - [ ] Any time after
+        -->
+        <div class="header-container">
+            <div class="header-item">
+                <h1>Juneteenth</h1>
+            </div>
+            
+            <div id="header-img">
+                <img alt="Pan-African Flag with Fist" src="./img/pngtree-pan-african-flag-fist-vector-graphic-celebrating-black-history-and-heritage-png-image_20348788.png">
+            </div>
+
+            <div class="header-item">
+                <h1>Journey</h1>
+            </div>
+        </div>
+        <section id="catchphrase">
+        <h2>Celebrating Freedom</h2>
+        <p>A central hub for education and community.</p>
+        <button type="button">Sign up for an Account!</button>
+        <button type="button">What's the Word?</button>
+        </section>
+    </header>
+
+        
+        <!-- about
+
+        Purpose:
+        - Section for general info about the event
+        - Contains a video, description, and key points about the event
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <section id="about" class="history-container">
+        <h2>The History of Juneteenth</h2>
+        <div class="iframe-container">
+        <iframe src="https://www.youtube.com/embed/lq8TNKZVEWs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p>Juneteenth is a federal holiday in the US on June 19th that celebrates the true end of slavery in America. Slaves in Texas didn't learn of their freedom until two years after the Emancipation Proclamation was signed, marking this day as the official day that slavery ended. While Juneteenth is a celebration centered on the Black American experience and the liberation of our people, it is an event for everyone. Families, local community leaders, students, and allies who want to engage in a day of reflection and education are welcome to join and it is a day for anyone who values American history and the ongoing journey toward true equality.</p>
+        </section>
+
+        <section id="community" class="expection-container">
+        <h3>What to Expect</h3>
+        <h4>Tag Line</h4>
+        <ul>
+            <li> <b>Bullet 1:</b> <i>Description</i></li>
+            <li> <b>Bullet 2:</b> <i>Description</i></li>
+            <li> <b>Bullet 3:</b> <i>Description</i></li>
+        </ul>
+        </section>
+
+        <!-- schedule
+
+        Purpose:
+        - Section for specific info about the event's schedule
+        - Contains images and descriptions of each activity
+
+        When To Modify:
+        - [ ] Project 2 (REQUIRED FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <section id="events" class="schedule-container">
+        <h2>Event Schedule</h2>
+
+        <img alt="" src="./img/juneteenth_image_3.jpg" width="25%"/>
+        <h3>Friday Morning - Community Gathering (Harambee)</h3>
+        <p>Gather with like minded individuals as we discuss current events and topics surrounding Juneteenth.</p>
+            
+        <img alt="Image description" src="./img/GettyImages-958296470Juneteenth-101beead8a43492bbde114fb03024ffb.jpg" width="25%"/>
+        <h3>Saturday Night - Community Dinner</h3>
+        <p>Enjoy cultrual homemade dishes made with love and that represent the warmth of the diaspora.</p>
+        </section>
+<!-- 
+        <img alt="Image description" src="./img/example.png"/>
+        <h3>Event Activity 2</h3>
+        <p>Description of event activity.</p> -->
+
+        <!-- rsvp [ADDED IN UNIT 6]
+
+        Purpose:
+        - Section for users to sign up for the event
+        - Contains a form for users to input their information, 
+        and a list of other users who have signed up
+
+        When To Modify:
+        - [ ] Project 6 (REQUIRED FEATURE) 
+        - [ ] Project 6 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+        <div id="rsvp">
+            <h2>RSVP</h2>
+            <div class="rsvp-container">
+                <div class="rsvp-para">
+                    <p>Juneteenth get together all week long! Come out and meet like minded individuals and celebrate Black Independence Day!</p>
+                </div>
+                <div class="rsvp-participants">
+                    <p>🎟️ DJ from Texas has RSVP'd.</p>
+                    <p>🎟️ Amy from New York has RSVP'd.</p>
+                    <p>🎟️ Teresa from Montana has RSVP'd.</p>
+                    <p id="rsvp-count">⭐ 3 people have RSVP'd to this event!</p>
+                </div>
+            </div>
+            
+
+            <!--- Sign RSVP Form --->
+            <div class="form-container">
+                <form id="rsvp-form" title="rsvp-form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name">
+
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email">
+
+                    <label for="hometown">Hometown</label>
+                    <input type="text" id="hometown" name="hometown">
+                </form>
+                <!-- Submit button -->
+                <button id="rsvp-button">Submit RSVP</button>
+            </div>      
+        </div>
+
+        <!-- success modal
+
+        Purpose:
+        - Modal that appears when a user successfully signs up for the event
+        - Contains a personalized message and image
+
+        When To Modify:
+        - [ ] Project 9 (REQUIRED FEATURE)
+        - [ ] Project 9 (STRETCH FEATURE) 
+        - [ ] Any time after
+        --> 
+
+        <div id="success-modal" class="modal">
+            <div class="modal-container">
+                <div id="modal-item">
+                    <p id="modal-text">🙌🏾Thank you for signing up! We'll see you at the event.🎉</p>
+                </div>
+                <div id="modal-item">
+                    <img src="./img/1000_F_206248217_mRiu1AAqQUn3YmO6RG5XcjHxtlYylhQO.jpg" alt="Clebration Confetti">
+                </div>
+                <div id="modal-item">
+                    <button id="modal-button">Okay!</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- links
+
+        Purpose:
+        - Links to other resources related to the event
+
+        When To Modify:
+        - [ ] Project 2 (STRETCH FEATURE) 
+        - [ ] Project 4 (STRETCH FEATURE) 
+        - [ ] Any time between / after
+        --> 
+        <section id="news" class="link-container">
+        <h2>Links</h2>
+
+        <!-- This <a> block is one link.  Copy and paste all 6 lines to create another link. -->
+        <a class="block" href="https://nmaahc.si.edu/" target="_blank">
+            <article>
+                <h3>National Museum of African American History & Culture</h3>
+                <p>Check out the museum in Washington, DC and experience Black History through the triumphs and tribulations of African Americans.</p>
+            </article>
+        </a>
+        <a class="block" href="https://www.youtube.com/@GarrisonHayes/videos" target="_blank">
+            <article>
+                <h3>Garrison Hayes - Independent Journalist</h3>
+                <p>Garrison Hayes is an independent journalist who makes videos on Black and American history to help people understand why things might be the way they are in the present.</p>
+            </article>
+        </a>
+        </section>
+            
+        <!-- footer [ADDED IN UNIT 3] -->
+        <div class="footer"><a href="https://en.wikipedia.org/wiki/Juneteenth">Learn More about Juneteenth</a>/<a href="https://www.linkedin.com/in/zamijah-shakeur-tompkins-b0b885297/">Linkedin</a></div>
+        <!-- script [ADDED IN UNIT 5] -->
+        <script src="index.js"></script>
+    </body>
+</html>

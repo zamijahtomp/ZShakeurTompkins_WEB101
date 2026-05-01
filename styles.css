@@ -1,0 +1,668 @@
+/*** VSCodeEDU preview fix 
+
+  Purpose:
+  - Fix VSCodeEDU issue that causes a white border to show around
+    the preview window
+
+  When To Modify:
+  - If you change the background color of your webpage, you may need to update this rule too.
+***/
+html {
+    background-color: var(--bg-color);
+}
+
+/*** body ***
+  
+  Purpose:
+  - Add style rules for the body of your webpage
+  - This is useful if you want a rule to apply to EVERYTHING on your page
+    - (Tip: You can always override these rules later in the stylesheet)
+
+  When To Modify:
+  - [ ] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+body {
+    /* Add a background color or image */
+    background-color: var(--bg-color); /* see bottom of file for color variables */
+
+    /* Customize the default size, color, and font for text*/
+    font-size: 16px;
+    color: var(--text-color);
+    /* font-family: Tahoma, sans-serif; This tells the browser: "Try to use `Tahoma`, and if you can't find it, use any sans-serif font." */
+    font-family: Oswald;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden; /* This prevents any accidental side-scrolling */
+}
+
+/*** Text ***
+  
+  Purpose: 
+  - Add style rules for headings (h1-6),
+    paragraphs (p), links (a), and buttons
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+h1 {
+    background-color: black;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+}
+
+#catchphrase {
+  background-color: #007A33;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+
+h3 {
+    text-align: center;
+}
+
+h4 {
+  font-style: italic;
+}
+
+p {
+    font-style: italic;
+    text-align: center;
+}
+
+a,
+a * {
+    font-style: bold;
+}
+
+a.block:link article {
+  color: #9f643d
+}
+
+a.block:visited article {
+  color: #1f0e02;
+}
+
+a.block:hover article{
+  background-color: #f8bbd0;
+}
+
+a.block:active article {
+  background-color: #e55a8b;
+}
+
+.header-button {
+    /* Example Style, replace with your own! */
+    background-color: black;    /* button color */
+    color: white;               /* text color */
+    border: none;               /* hides the default border */
+    padding: 5px 12px;          /* space between button's text and edge */
+    border-radius: 10px;         /* curved edges instead of square */
+    cursor: pointer;            /* makes the cursor change when over button */
+    transition-duration: .20s;
+    /* text-align: center; */
+    margin: 50px 100px;
+    font-size: 20pt;
+    font-family: Oswald;
+}
+
+.header-button:hover {
+    /* Make the button look different when the user hovers over it */
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: rgb(41, 41, 41);
+}
+
+.header-item:nth-of-type(1) {
+    display: flex;        /* The parent holds the children in a row */
+    flex-direction: row;
+    color: white;
+}
+
+.header-item:nth-of-type(3) {
+    display: flex;        /* The parent holds the children in a row */
+    flex-direction: row;
+    color: white;
+}
+
+.dark-mode .header-item:nth-of-type(1) {
+    display: flex;        /* The parent holds the children in a row */
+    flex-direction: row;
+    color: gray;
+}
+
+.dark-mode .header-item:nth-of-type(3) {
+    display: flex;        /* The parent holds the children in a row */
+    flex-direction: row;
+    color: gray;
+}
+
+.main-header-block {
+    background-color: #007A33; /* Matches your catchphrase green */
+    border-bottom-left-radius: 40px;  /* Adjust the roundness here */
+    border-bottom-right-radius: 40px;
+    overflow: hidden; /* This is CRITICAL: it clips the sharp corners of the internal divs */
+    width: 100%;
+}
+
+/* Ensure no gaps between the pieces */
+.navbar ul, 
+.header-container, 
+#catchphrase {
+    margin: 0;
+    padding: 0; 
+    border-radius: 0; /* Clear any old rounding on the internal parts */
+}
+
+#catchphrase {
+    /* Keep the padding so the buttons aren't touching the edge */
+    padding-bottom: 20px; 
+}
+
+.dark-mode #catchphrase h2 {
+    /* Keep the padding so the buttons aren't touching the edge */
+    color: gray;    
+}
+
+.dark-mode #catchphrase p {
+    /* Keep the padding so the buttons aren't touching the edge */
+    color: gray;    
+}
+
+section#catchphrase button {
+  background-color: var(--bg-color-body);
+  font-family: Oswald;
+  font-size: 11pt;
+  padding: 10px;
+  border-radius: 10px;
+  margin: 0px 10px;
+  transition-duration: .20s;
+}
+
+section#catchphrase button:hover {
+  cursor: pointer;
+  background-color: #015122;
+  font-family: Oswald;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 0px 10px;
+}
+/*** header ***
+  
+  Purpose:
+  - Add style rules for your website's header section
+
+  When To Modify:
+  - [X] Project 3 (REQUIRED FEATURE) 
+  - [ ] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.header-container {
+    display: flex;
+    justify-content: center; /* Horizontal center */
+    align-items: center;     /* Vertical center */
+    flex-wrap: wrap; /* Allows items to drop to the next line */
+    background-color: black;
+    width: 100%;
+    padding: 30px 0;
+}
+
+/* This makes your header beautiful on phones */
+@media (max-width: 600px) {
+    .main-header-block {
+        flex-direction: column; 
+        padding: 20px;
+    }
+    
+    .navbar ul {
+        flex-direction: column; /* Stacks links vertically */
+        gap: 10px;
+        padding: 0;
+    }
+
+    /* Makes the video container responsive so it doesn't cut off */
+    iframe {
+        width: 100% !important;
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+}
+
+#header-img {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Space between the fist and the text */
+}
+
+#header-img h1 {
+    margin: 0;
+    color: white;
+    justify-content: center;
+}
+
+#header-img img {
+  width: 80px;
+  height: auto;
+  margin: 0; /* Remove the 'auto' margin if using flex centering */
+}
+
+
+/*** footer ***
+  
+  Purpose:
+  - Add style rules for your website's footer section
+
+  When To Modify:
+  - [ ] Project 3 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+.footer {
+    background-color: #b7a395;
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    font-size: 10pt;
+    text-align: center; /* Centers the links */
+    padding: 5px 0;    /* Adds space so it's not a thin line */
+}
+
+.footer a {
+    margin: 0 5px;   
+    color: #231942;    /* Uses dark text color variable */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*** Navigation bar (navbar) ***
+  
+  Purpose:
+  - Add style rules for your website's navbar
+
+  When To Modify:
+  - [ ] Project 4 (REQUIRED FEATURE) 
+  - [ ] Any time after
+***/
+
+.navbar ul {
+    z-index: 1000; /* Ensures the navbar is on top of other elements */
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    margin: 0;
+    padding: 0px 0px;
+}
+
+.navbar ul li {
+    margin: 10px;
+}
+
+.navbar ul li a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    background-color: black;    /* button color */
+    color: white;               /* text color */
+    border: none;               /* hides the default border */
+    border-radius: 10px;         /* curved edges instead of square */
+    cursor: pointer;            /* makes the cursor change when over button */
+    transition-duration: .20s;
+    font-family: Oswald;
+    
+}
+
+.navbar ul li a:hover {
+    padding: 10px 30px;
+    background-color: rgb(41, 41, 41);
+    border-radius: 5px;
+    margin: 0px;
+}
+
+.navbar button {
+  background-color: black;
+  font-family: Oswald;
+  color: white;
+  font-size: 11pt;
+  padding: 5px;
+  border-radius: 10px;
+  transition-duration: .20s;
+}
+
+.navbar button:hover {
+  cursor: pointer;
+  background-color: #4c514e;
+  font-family: Oswald;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 0px 10px;
+}
+
+/*** About Section ***
+  
+  Purpose:
+  - Add style rules for your website's About section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+/*** Schedule Section ***
+  
+  Purpose:
+  - Add style rules for your website's Schedule section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+/*** Links Section ***
+  
+  Purpose:
+  - Add style rules for your website's Links section
+
+  When To Modify:
+  - [ ] Project 3 (OPTIONAL)
+  - [ ] Project 4 (STRETCH FEATURE) 
+  - [ ] Any time after
+***/
+
+
+/*** RSVP Section [ADDED IN UNIT 6]
+  
+  Purpose:
+  - Add style rules for your website's RSVP form
+
+  When To Modify:
+  - [ ] Project 6 (REQUIRED FEATURE)
+  - [ ] Project 7 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+#rsvp h2 {
+  background-color: #b7a395;
+  display: flex;
+  padding: 10px 0px;
+  border-radius: 20px;
+  /* Put space around the edges of the webpage */
+  margin: 10px 200px;
+  justify-content: center;
+}
+
+.rsvp-container {
+    background-color: #b7a395;
+    display: flex;
+    flex-direction: row;
+    padding: 10px 10px;
+    border-radius: 20px;
+    /* Put space around the edges of the webpage */
+    margin: 10px 25px;
+}
+
+.form-container {
+    background-color: #b7a395;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 10px;
+    border-radius: 20px;
+    /* Put space around the edges of the webpage */
+    margin: 10px 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+#rsvp-form {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to drop to the next line */
+  gap: 10px;      /* Adds nice spacing between inputs */
+}
+
+.rsvp-para {
+    left: 0;
+    bottom: 0;
+    font-size: 10pt;
+    text-align: center; /* Centers the links */
+    padding: 5px 0;    /* Adds space so it's not a thin line */
+    width: 55%;
+    padding-right: 10px;
+}
+
+.rsvp-participants {
+  width: 45%;
+  padding-right: 10px;
+}
+
+#rsvp-button {
+  cursor: pointer;
+  background-color: #b7a395;
+  font-family: Oswald;
+  font-size: 11pt;
+  padding: 10px;
+  border-radius: 10px;
+  transition-duration: .20s;
+  width: 200px;
+}
+
+.error {
+    border: 2px solid red;
+    background-color: #ffcccc;
+
+  /* Set border-color and background */
+}
+/*** Animations [PLACEHOLDER] [ADDED IN UNIT 8] ***/
+/*** Success Modal  ***
+  
+  Purpose:
+  - Add style rules to your website's pop-up modal, which appears
+    when a user successfully submits the RSVP form
+
+  When To Modify:
+  - [ ] Project 9 (REQUIRED FEATURE)
+  - [ ] Any time after
+***/
+
+.modal {
+  display: none;   /* modal should be hidden by default*/
+  position: fixed; /* modal cannot move around the screen */
+  z-index: 2;      /* modal appears above other elements */ 
+  
+  /* Make the modal fill the entire screen */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+
+  /* Add a semi-transparent background to shadow non-modal elements*/
+  background-color: rgba(0,0,0,0.4); /* 40% opacity black */
+
+  /* Flexbox settings for modal */
+  /* These won't apply until we update "display:" from "hidden" to "flex" in our JS */
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-container {
+    /* Change modal size and spacing here */
+    padding: 50px;
+    width: 45%;
+
+    /* Customize modal style here */
+    background-color: #9f643d;
+    color: black;
+    text-align: center;
+    font-size: 1rem;
+    font-family: monospace;
+    border-radius: 50px;
+
+    /* Optional: Use flexbox to customize .modal-item layout */
+    display: flex;
+    flex-direction: column;
+
+}
+
+#modal-item button{
+  cursor: pointer;
+  background-color: #cdac94;
+  font-family: Oswald;
+  font-size: 11pt;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 10px;
+  transition-duration: .20s;
+  width: 200px;
+}
+
+#modal-item img {
+  max-width: 100%;  /* Ensures the image doesn't spill out horizontally */
+  height: auto;     /* Maintains the original aspect ratio so it doesn't look squished */
+  display: block;   /* Removes extra space at the bottom of the image */
+  margin: 0 auto;   /* Centers it if the bubble is wider than the image */
+}
+/*** Dark Mode [ADDED IN UNIT 5] ***/
+/* Add style to button */
+#theme-button {
+
+}
+
+
+/* Customize Dark Mode Theme */
+.dark-mode {
+  background-color: #542712;
+  color:#716055
+}
+
+/* Example: Different dark mode style for h1 */
+.dark-mode h1 {
+    
+}
+
+.dark-mode #catchphrase {
+  background-color: #015122;
+  padding-top: 1px;
+}
+
+.dark-mode #catchphrase button{
+  background-color: #015122;
+}
+
+.dark-mode .history-container {
+  background-color: rgb(180, 177, 144);
+}
+/* Example: Different dark mode style for visited links */
+.dark-mode a:visited * {
+
+}
+
+/*** Custom Colors (OPTIONAL) ***
+  
+  Purpose:
+  - Use CSS variables to define custom colors for your website
+  - To get you started, we've provided the color scheme used in our example site.
+  - To reference a color variable in your css, use var(--variable-name) in place of a color value
+
+  When To Modify:
+  - [ ] Any time (OPTIONAL)
+***/
+
+:root {
+    /* Light Mode */
+    --bg-color: #A0522D;
+    --bg-color-body: #007A33;
+    --text-color: #231942;
+
+    /* Dark Mode */
+    --bg-color-dark-mode: #3e3377;
+    --text-color-dark-mode: #fff;
+
+    /* Accent Colors */
+    --accent-color-light: #d2cff5;
+    --accent-color-medium: #684fb5;
+    --accent-color-dark: #482f95;
+    --accent-color-darkest: #231942;
+    --accent-color-green: #28eb76;
+
+    /* Error Colors */
+    --error-color: #f8bbd0;
+    --error-color-border: #e63946;
+}
+
+.history-container {
+    background-color: beige;
+    padding: 10px 10px;
+    border-radius: 20px;
+    /* Put space around the edges of the webpage */
+    margin: 10px 25px;
+}
+
+.expection-container {
+    background-color: rgba(230, 224, 204, 0.959);
+    padding: 10px 10px;
+    border-radius: 20px;
+    /* Put space around the edges of the webpage */
+    margin: 10px 25px;
+}
+
+.schedule-container {
+    background-color: rgba(230, 224, 204, 0.959);
+    padding: 10px 10px;
+    border-radius: 20px;
+    /* Put space around the edges of the webpage */
+    margin: 10px 25px;
+}
+
+.link-container {
+    background-color:#cea589;
+    padding: 10px 10px;
+    border-radius: 20px;
+    /* Put space around the edges of the webpage */
+    margin: 10px 25px;
+}
+
+
+.iframe-container {
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+  max-height: 100%;
+  /* align-items: center;     Centers vertically */
+  height: 250px;           /*vh = Takes full viewport height for vertical centering example */
+  width: 100%;
+}
+
+.iframe-container iframe {
+  width: 500px;  /* This makes the video fill 100% of the 50% container */
+  height: 100%; /* This makes the video fill the 250px height you set */
+  border: none; /* Optional: removes the default border around videos */
+}
+
+
+
+img { 
+  border-radius: 10px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+}
