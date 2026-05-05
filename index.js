@@ -204,9 +204,9 @@
 
 // motionButton.addEventListener("click", reduceMotion);
 
-//   // TODO: Loop through all inputs
+//   // Loop through all inputs
 //   // for (let j = 0; j < rsvpInputs.length; j++) {
-//   //   // TODO: Inside loop, validate the value of each input
+//   //   // Inside loop, validate the value of each input
 //   //   // Only validate text inputs, skip the submit button
 //   //   if (rsvpInputs[j].type === "text") {
 //   //       if (rsvpInputs[j].value.length < 2) {
